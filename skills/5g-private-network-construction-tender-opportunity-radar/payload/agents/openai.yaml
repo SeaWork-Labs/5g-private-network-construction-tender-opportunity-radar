@@ -1,0 +1,19 @@
+display_name: "5G专网建设招投标商机雷达【严选】"
+display_name_en: "5G Private Network Construction Tender Radar"
+short_description: "发现5G专网建设商机，核验组网模式与频段、基站与核心网规模、切片与边缘配置、终端数量与SLA验收资质"
+description: "查询以5G专网建设（园区与行业5G专网无线接入与基站、5GC核心网与UPF、MEC边缘计算与网络切片、CPE与行业终端、规划勘测设计、集成部署、运维扩容与验收）为标的的招标、中标、意向与变更公告。按类别、地区、时间、金额与主体筛选；默认全国近30天第1页，分析默认近6个月采样。区分无线接入与基站、核心网与边缘切片、终端与行业配套、规划集成运维四类形态；仅写「5G专网」「5G建设」而未披露是专网建设还是运营商公网基站集采、WLAN无线覆盖、行业专线、终端套餐、应用平台或同词异义品类的，标「专网标的待核验」；未披露组网模式与频段、基站与核心网规模、切片与边缘配置、终端数量、SLA与验收资质的标「建设范围待核验」。频段、规格、数量、资质与计价以公告原文为准，不预设厂商型号，不评价优劣，不代为选型或投标。排除运营商公网5G集采与室分、公众套餐与流量卡、WLAN与无线AP、行业专网线路、光传输与布线工程、云资源与服务器、5G应用平台与示范项目、无线电检测认证。"
+default_prompt: "使用 $5g-private-network-construction-tender-opportunity-radar 查找5G专网建设商机，并依据公告核验组网模式与频段、基站与核心网规模、切片与边缘配置、终端数量、SLA与验收指标。"
+examples_zh:
+  - "查全国近30天5G专网建设项目的招标公告，先看第1页。"
+  - "核验这份5G专网公告是否写明组网模式与频段、基站与核心网规模、切片与边缘配置、终端数量、SLA与验收资质要求。"
+  - "分析近6个月5G专网建设公告的地区分布，区分无线接入与基站、核心网与边缘切片、终端与行业配套、规划集成运维，说明样本范围与限制。"
+examples_en:
+  - "Find 5G private network construction tenders nationwide from the last 30 days and show the first page."
+  - "Verify whether this private 5G tender states the networking mode and spectrum, base station and core scale, slicing and edge setup, terminal counts, SLA, acceptance metrics and qualifications."
+  - "Analyze the regional distribution of private 5G construction notices over the last six months, separating radio access and base stations, core network and edge slicing, terminals and industry equipment, and planning, integration and operations, and state the sample limits."
+interface:
+  display_name: "5G专网建设招投标商机雷达【严选】"
+  short_description: "发现5G专网建设商机，核验组网模式与频段、基站与核心网规模、切片与边缘配置、终端数量与SLA验收资质"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $5g-private-network-construction-tender-opportunity-radar 查找并核验5G专网建设商机。"
